@@ -11,6 +11,7 @@ Get a page of search results.
 |    `q_lang`|  string |  query |               no | Query language |
 | `q_exclude`| string[]|  query |  no (repeatable) | Terms to exclude from results (`-term`) |
 | `q_include`| string[]|  query |  no (repeatable) | Terms to require in results (`"term"`) |
+|       `qid`|  string |  query |               no | ID of previous query. Used for tracking, we'd appreciate it if you set this |
 |    `offset`| integer |  query |               no | Result offset number (starts at 0) |
 | `page_size`| integer |  query |               no | Number of results requested (default 100) |
 |       `uid`|  string |  query | no (but please use this anyways) | User/session ID |
@@ -78,5 +79,8 @@ This endpoint records when a user clicked on a result, for evaluation and person
 | Name | Type | In | Required | Description
 |--------|---------|--------|------------------|----------------|
 | `uid` | string | query | yes | User ID |
+| `qid` | string | query |  no | Query ID (if absent, we assume it's the user's last query, but please set this for higher accuracy) |
+| `url` | string | query | yes | URL that the user ended up clicking on |
 
-Check back here 
+## Result
+None (HTTP 200 indicates success.
