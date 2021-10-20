@@ -10,4 +10,4 @@ This endpoint records when a user clicked on a result, for evaluation and person
 | `url` | string | query | yes | URL that the user ended up clicking on |
 
 ## Result
-None (HTTP 200 indicates success.
+None (HTTP 200 indicates success).
