@@ -63,7 +63,7 @@ interface ResultEntry {
     url: string;
     /** Result title */
     title: string;
-    /** Blurb to display about 
+    /** Blurb to display about */
     snippet?: string;
     last_updated?: Date;
 }
