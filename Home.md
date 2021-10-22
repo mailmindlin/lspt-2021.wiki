@@ -1,1 +1,1 @@
-Welcome to the lspt-querying-j wiki!
+Welcome to the LSPT 2021 wiki!
