@@ -12,4 +12,4 @@
 
 # Text Transform
 
-# Ranking
+# [Ranking](Ranking-Endpoints)
