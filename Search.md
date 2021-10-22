@@ -3,19 +3,20 @@
 Get a page of search results.
 
 ## Parameters
-| Name | Type | In | Required | Description
-|------------|---------|--------|------------------|----------------|
-|         `q`|  string |  query |              yes | Raw query text |
-|    `q_site`|  string |  query |               no | Site search (similar to `site:` on google) |
-|    `q_lang`|  string |  query |               no | Query language |
-| `q_exclude`| string[]|  query |  no (repeatable) | Terms to exclude from results (`-term`) |
-| `q_include`| string[]|  query |  no (repeatable) | Terms to require in results (`"term"`) |
-|       `qid`|  string |  query |               no | ID of previous query. Used for tracking, we'd appreciate it if you set this |
-|    `offset`| integer |  query |               no | Result offset number (starts at 0) |
-| `page_size`| integer |  query |               no | Number of results requested (default 100) |
-|       `uid`|  string |  query | no (but please use this anyways) | User/session ID |
-|    `Accept`|  string | header |              yes | Type of result document (one of: `application/json`, `application/xml`, `text/xml`) |
-|`User-Agent`|  string | header |              yes | We will use this like an API key, so make this something special | 
+|            Name |    Type |     In |         Required |    Description |
+|-----------------|---------|--------|------------------|----------------|
+|              `q`|  string |  query |              yes | Raw query text |
+|         `q_site`|  string |  query |               no | Site search (similar to `site:` on google) |
+|         `q_lang`|  string |  query |               no | Query language (overrides `Accept-Language` if provided). Value should be an [IETF language tag] (https://en.wikipedia.org/wiki/IETF_language_tag) |
+|      `q_exclude`| string[]|  query |  no (repeatable) | Terms to exclude from results (`-term`) |
+|      `q_include`| string[]|  query |  no (repeatable) | Terms to require in results (`"term"`) |
+|            `qid`|  string |  query |               no | ID of previous query. Used for tracking, we'd appreciate it if you set this |
+|         `offset`| integer |  query |               no | Result offset number (starts at 0) |
+|      `page_size`| integer |  query |               no | Number of results requested (default 100) |
+|            `uid`|  string |  query | no (but please use this anyways) | User/session ID |
+|         `Accept`|  string | header |              yes | Type of result document (one of: `application/json`, `application/xml`, `text/xml`) |
+|`Accept-Language`|  string | header |               no | Query language |
+|     `User-Agent`|  string | header |              yes | We will use this like an API key, so make this something special | 
 
 The `q_XXX` parameters are all optional, and we support parsing them from the query string (i.e., `q=site:reddit.com` is equivalent to `q_site=reddit.com`)
 
@@ -27,7 +28,8 @@ We rate-limit by User-Agent, so if you set it to something generic that might en
 |     `X-RateLimit-Limit` |  number |  API requests remaining in rate limit |
 | `X-RateLimit-Remaining` | integer | API requests remaining in time period |
 |     `X-RateLimit-Reset` | integer (unix timestamp) | Date when rate limit resets |
-| `Content-Type` | string | See `Accept` parameter |
+|      `Content-Language` | string | Reciprocal of `Accept-Language`/`q_lang` |
+|          `Content-Type` | string | See `Accept` parameter |
 
 ## Result 
 We return a JSON or XML document QueryResult, depending on the `Accept` parameter:
