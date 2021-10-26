@@ -4,18 +4,20 @@
 - [Track Results](Querying-Endpoints#Track-Results)
   - Track what result the user ended up clicking on
 
-# [Document Data Store](DDS-Endpoints)
-- [Fetch Documents](DDS-Endpoints#Fetch-Documents)
+# [Ranking](Ranking-Endpoints)
+- [Rank Documents](Indexing-Endpoints#Rank-Documents)
+- [GetDocsAND](Indexing-Endpoints#GetDocsAND)
 
 # [Indexing](Indexing-Endpoints)
 - [GetDocsOR](Indexing-Endpoints#GetDocsOR)
 - [GetDocsAND](Indexing-Endpoints#GetDocsAND)
 - [ReadyToReceive](Indexing-Endpoints#ReadyToReceive)
 
-# Crawling
+# [Document Data Store](DDS-Endpoints)
+- [Fetch Documents](DDS-Endpoints#Fetch-Documents)
 
-# Text Transform
+# [Text Transformation](Text-Transformation-Endpoints)
 
-# [Ranking](Ranking-Endpoints)
-- [Rank Documents](Indexing-Endpoints#Rank-Documents)
-- [GetDocsAND](Indexing-Endpoints#GetDocsAND)
+# [Link Analysis](Link-Analysis-Endpoints)
+
+# [Crawling](Crawling-Endpoints)

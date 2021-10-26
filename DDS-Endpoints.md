@@ -11,8 +11,6 @@ We upload a JSON document with the DocumentIDs requested
 type DocumentRequest = Array<string>;
 ```
 
-## Result Headers
-
 ## Download
 A JSON document is returned with the results:
 ```typescript
