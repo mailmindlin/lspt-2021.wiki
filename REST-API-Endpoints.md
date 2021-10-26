@@ -1,7 +1,7 @@
 # [Querying](Querying-Endpoints)
-- [Search](Search)
+- [Querying-Endpoints#Search](Search)
   - Get a page of search results
-- [Track Results](Track-results)
+- [Querying-Endpoints#Track-Results](Track-results)
   - Track what result the user ended up clicking on
 
 # [Document Data Store](DDS-Endpoints)
