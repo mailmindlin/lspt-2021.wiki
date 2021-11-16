@@ -11,13 +11,23 @@ interface RankRequest {
     //TODO: should this be a string, for semantic versioning?
     api_version: number;
     query: ProcessedQuery;
-    language: string;
+    /** Set to `true` if the query contains sensitive data, and shouldn't be logged */
+    sensitive: boolean;
     //TODO: make this pagination similar to Querying's, with offset/count?
     first_result: number;
     last_result: number;
 }
 interface ProcessedQuery {
+    /** Raw query text (please don't rely on this) */
     raw: string;
+    /** Query language */
+    lang: string;
+    /** Set of literals to require in all results */
+    include: string[];
+    /** Set of literals to exclude from all results */
+    exclude: string[];
+    /** Site filter */
+    site?: string;
     //TODO: we need to figure out what goes here
 }
 ```
