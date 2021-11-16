@@ -32,3 +32,10 @@ interface Endpoint1Result {
 
 }
 ```
+
+# uncrawl_URLs
+## Inputs
+List of N URLs
+# Output
+HTTP status
+# run_PageRank
