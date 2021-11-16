@@ -11,7 +11,7 @@ interface RankRequest {
     //TODO: should this be a string, for semantic versioning?
     api_version: number;
     query: ProcessedQuery;
-    /** Set to `true` if the query contains sensitive data, and shouldn't be logged */
+    /** Set to `true` if the query contains sensitive data (i.e., has implications for user privacy), and shouldn't be logged */
     sensitive: boolean;
     //TODO: make this pagination similar to Querying's, with offset/count?
     first_result: number;
