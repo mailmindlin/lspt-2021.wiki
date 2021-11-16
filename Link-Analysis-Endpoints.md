@@ -32,7 +32,8 @@ interface Endpoint1Result {
 
 }
 ```
-
+# crawl_URLs
+# get_outgoing_URLs
 # uncrawl_URLs
 ## Inputs
 List of N URLs
